@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>One Last Thing ❤️</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background-image: url("https://i.pinimg.com/1200x/4f/db/bc/4fdbbc4de8d9f8fb75d64e5f89c601f1.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            position: relative;
+        }
+
+
+        /* MAIN CARD */
+
+        .card {
+
+            width: 90%;
+            max-width: 700px;
+
+            background-color: rgba(255, 255, 255, 0.88);
+
+            border: 3px solid white;
+
+            border-radius: 25px;
+
+            padding: 35px;
+
+            text-align: center;
+
+            box-shadow:
+                0 10px 30px rgba(0,0,0,0.25);
+
+            animation: appear 1s ease;
+
+        }
+
+
+
+        h1 {
+
+            color: #9b3d68;
+
+            font-size: 35px;
+
+            margin-bottom: 10px;
+
+        }
+
+
+        .subtitle {
+
+            color: #555;
+
+            font-size: 18px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        /* INPUTS */
+
+        input,
+        textarea {
+
+            width: 100%;
+
+            padding: 14px;
+
+            margin: 8px 0;
+
+            border: 2px solid pink;
+
+            border-radius: 12px;
+
+            font-family: "Times New Roman", serif;
+
+            font-size: 16px;
+
+            outline: none;
+
+        }
+
+
+        input:focus,
+        textarea:focus {
+
+            border-color: deeppink;
+
+            box-shadow:
+                0 0 10px rgba(255,105,180,0.4);
+
+        }
+
+
+        textarea {
+
+            height: 150px;
+
+            resize: none;
+
+        }
+
+
+        /* BUTTON */
+
+        .send-button {
+
+            margin-top: 20px;
+
+            padding: 14px 30px;
+
+            border: none;
+
+            border-radius: 30px;
+
+            background-color: #ff7fa8;
+
+            color: white;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+
+        }
+
+
+        .send-button:hover {
+
+            background-color: #ff4f88;
+
+            transform: scale(1.08);
+
+        }
+
+
+        /* HEART */
+
+        .heart {
+
+            font-size: 60px;
+
+            margin: 10px;
+
+            animation: heartbeat 1.2s infinite;
+
+        }
+
+
+
+        /* SUCCESS MESSAGE */
+
+        #success {
+
+            display: none;
+
+            margin-top: 25px;
+
+            padding: 20px;
+
+            background-color: rgba(255,192,203,0.5);
+
+            border-radius: 15px;
+
+            color: #8b3158;
+
+            font-size: 20px;
+
+            animation: appear 0.7s ease;
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+    <h1>
+        One Last Thing...
+    </h1>
+
+
+    <p class="subtitle">
+        Tell me anything you want to tell me.  don't forget to take screenshot my love.
+    </p>
+
+
+    <form
+
+    >
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Your name ❤️"
+        >
+
+
+        <textarea
+            name="message"
+            placeholder="Write something for me... 💕"
+        
+        ></textarea>
+
+
+        <input
+            type="hidden"
+            name="subject"
+            value="Our Anniversary Message ❤️"
+        >
+
+    <a href="lastpage2.html">
+       <button
+            ref="index.html"
+        >
+            mwuah 💌
+
+    </a>
+    
+        
+    
+
+        </form>
+
+
+    <!-- SUCCESS -->
+
+    <div id="success">
+
+        ❤️ Message sent! ❤️
+
+        <br><br>
+
+        Thank you for making this memory with me. 🥺
+
+        <br>
+
+        Here's to many more years together. 💕
+
+    </div>
+
+
+</div>
+
+
+<script>
+
+    function showSuccess() {
+
+        document.getElementById("success").style.display = "block";
+
+    }
+
+</script>
+
+
+</body>
+</html>

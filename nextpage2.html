@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Journey </title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+
+            background-image: url("https://i.pinimg.com/1200x/4f/db/bc/4fdbbc4de8d9f8fb75d64e5f89c601f1.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+        
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1 {
+            color: rgb(253, 253, 255);
+            text-align: center;
+            text-shadow: 2px 2px 5px darkblue;
+            margin-bottom: 25px;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+
+            background-color: rgba(255, 255, 255, 0.80);
+            border: 3px dashed black;
+            border-radius: 20px;
+
+            padding: 25px;
+            box-sizing: border-box;
+        }
+
+        .container p {
+            text-align: center;
+            font-size: 20px;
+            background-color: rgba(255, 255, 255, 0.0);
+        }
+
+        /* IMAGE SCROLL */
+        .image-scroll {
+            display: flex;
+            gap: 20px;
+
+            overflow-x: auto;
+
+            padding: 15px;
+
+            scroll-snap-type: x mandatory;
+        }
+
+        .image-scroll img {
+            width: 280px;
+            height: 280px;
+
+            object-fit: cover;
+
+            border-radius: 15px;
+            border: 3px solid black;
+
+            flex-shrink: 0;
+
+            scroll-snap-align: center;
+        }
+
+        /* SCROLLBAR */
+        .image-scroll::-webkit-scrollbar {
+            height: 10px;
+        }
+
+        .image-scroll::-webkit-scrollbar-thumb {
+            background: grey;
+            border-radius: 10px;
+        }
+
+        .image-scroll::-webkit-scrollbar-track {
+            background: grey;
+            border-radius: 10px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+
+            background-color: lightblue;
+
+            border: none;
+            border-radius: 10px;
+
+            font-size: 16px;
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: deepskyblue;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1> Our Journey so Far</h1>
+
+    <div class="container">
+
+        <p> Babu, three years have passed since we become officially together.
+            so many memmories we have shared together,
+            <br>
+            and each time i love you more and more. 
+        </p>
+
+        <div class="image-scroll">
+
+            <img src="mar3.jpeg" alt="Photo 1">
+
+            <img src="mar4.jpeg" alt="Photo 2">
+
+            <img src="mar5.jpeg" alt="Photo 3">
+
+            <img src="mar6.jpeg" alt="Photo 4">
+
+            <img src="mar7.jpeg" alt="Photo 5">
+
+        </div>
+
+    </div>
+
+    <a href="nextpage3.html">
+        <button> you want more? Click me </button>
+    </a>
+
+</body>
+</html>
